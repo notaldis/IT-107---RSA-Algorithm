@@ -1,0 +1,35 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# User accounts and authentication records
+database/*.json
+
+# Private and public user key storage
+keys/users/*
+
+# Message archives
+messages/*.jsonl
+
+# Activity logs
+logs/*.jsonl
+
+# Development backups
+backups/
+phase17_backup/
+phase18_backup/
+*.backup
+*.backup.*
+*.phase*_backup
+*.before_*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
